@@ -1,17 +1,17 @@
 # Welcome to the ESP8266-Hygrometer wiki!
 
-### How to assemble the electronics: 
-
-What do you need:
+### What do you need:
 1. ESP-8266 nodemcu
 2. DS18B20 1-wire tempsensor
 3. micro switch
-4. GY-521 Gyro & Beschleunigungssensor (MPU-6050 auf passendem breakout Board)
+4. GY-521 MPU-6050 3-Axis-Gyroskop
 5. Resistors: 4k7 Ohm, 220k Ohm, 330 Ohm
-6. Lochrasterplatine 3x4cm oder Platine aus Sammelbestellung
-7. Lipo Lademodul TP4056 (6 pin recommended)
-8. 18650 LiIo Zelle (z.B. Panasonic NCR18650B)
+6. Breadboard 3x4cm
+7. TP4056 Micro USB 5V 1A Lithium Li - Ion Batterie Charger Modul
+8. 18650 LiIo Cell(z.B. Panasonic NCR18650B)
+9. Geo-Caching Petling (Size: Micro)
 
+### How to assemble the electronics: 
 http://www.ispindel.de/docs/iSpindelbreadboard.html
 
 ### 
