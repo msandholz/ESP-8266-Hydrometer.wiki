@@ -14,4 +14,11 @@
 ### How to assemble the electronics: 
 http://www.ispindel.de/docs/iSpindelbreadboard.html
 
-### 
+### Schaltplan:
+http://www.ispindel.de/docs/Schaltplan.html
+
+### 3D-Schlitten: 
+https://www.thingiverse.com/search?q=iSpindel&type=things&sort=relevant
+https://github.com/universam1/iSpindel/tree/master/drawer
+
+
