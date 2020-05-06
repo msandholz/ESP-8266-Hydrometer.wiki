@@ -1,5 +1,5 @@
-Welcome to the ESP8266-Hygrometer wiki!
+# Welcome to the ESP8266-Hygrometer wiki!
 
-# How to assamble the electronics 
+### How to assamble the electronics 
 
 http://www.ispindel.de/docs/iSpindelbreadboard.html
