@@ -22,7 +22,7 @@ https://www.thingiverse.com/search?q=iSpindel&type=things&sort=relevant
 https://github.com/universam1/iSpindel/tree/master/drawer
 
 ### Firmware: Flashen über USB
-1. Download und Starten von NodeMCU-Flasher
+1. Download und Starten von NodeMCU-Flasher (https://www.az-delivery.de/blogs/azdelivery-blog-fur-arduino-und-raspberry-pi/nodemcu-flash-tool)
 2. neuestes Release aus /bin Folder downloaden (Wichtig: Download "button" wählen um die Datei korrekt herunterzuladen)
 3. COM Port den Wemos auswählen
 4. Tab Config als erste Datei die .bin auswählen
