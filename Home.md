@@ -17,7 +17,7 @@ http://www.ispindel.de/docs/iSpindelbreadboard.html
 ### Schaltplan:
 http://www.ispindel.de/docs/Schaltplan.html
 
-![](DS18S20.png)
+![](msandholz/ESP-8266-Hygrometer/DS18S20.png)
 
 ### 3D-Schlitten: 
 https://www.thingiverse.com/search?q=iSpindel&type=things&sort=relevant
