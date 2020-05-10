@@ -21,5 +21,13 @@ http://www.ispindel.de/docs/Schaltplan.html
 https://www.thingiverse.com/search?q=iSpindel&type=things&sort=relevant
 https://github.com/universam1/iSpindel/tree/master/drawer
 
-### Firmware
-https://github.com/universam1/iSpindel
+### Firmware: Flashen über USB
+1. Download und Starten von NodeMCU-Flasher
+2. neuestes Release aus /bin Folder downloaden (Wichtig: Download "button" wählen um die Datei korrekt herunterzuladen)
+3. COM Port den Wemos auswählen
+4. Tab Config als erste Datei die .bin auswählen
+5. Tab Flashen klicken, Fortschrittsbalken ist zu sehen
+6. Nach erfolgreichem Flash RESET Taste drücken
+
+Evtl. über Serial Monitor (bsp. Arduino IDE) die Statusmeldungen sehen.
+Der Config Mode ist aktiv wenn die LED im 1s Rhythmus blinkt. Man kann ihn beenden über Link im Portal oder über Timeout 5min.
