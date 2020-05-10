@@ -36,4 +36,4 @@ Der Config Mode ist aktiv wenn die LED im 1s Rhythmus blinkt. Man kann ihn beend
 
 ### iSpindel konfigurieren
 1. Smartphone mit WLAN SSID "iSpindel" verbinden.
-2. Im Browser die IP-Adresse 192.2.2.2 eingeben. 
+2. Im Browser die IP-Adresse 192.168.4.1 eingeben. 
