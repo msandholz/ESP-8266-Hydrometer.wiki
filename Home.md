@@ -33,3 +33,7 @@ https://github.com/universam1/iSpindel/tree/master/drawer
 
 Evtl. über Serial Monitor (bsp. Arduino IDE) die Statusmeldungen sehen.
 Der Config Mode ist aktiv wenn die LED im 1s Rhythmus blinkt. Man kann ihn beenden über Link im Portal oder über Timeout 5min.
+
+### iSpindel konfigurieren
+1. Smartphone mit WLAN SSID "iSpindel" verbinden.
+2. Im Browser die IP-Adresse 192.2.2.2 eingeben. 
