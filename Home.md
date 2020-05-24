@@ -1,15 +1,18 @@
 # Welcome to the ESP8266-Hygrometer wiki!
 
+
 ### What do you need:
-1. ESP-8266 nodemcu
-2. DS18B20 1-wire tempsensor
+1. ESP-8266 nodemcu                                                  = 4,95 €
+2. DS18B20 1-wire tempsensor                                         = 1,60 € (5 pc. = 7,99 €)
 3. micro switch
-4. GY-521 MPU-6050 3-Axis-Gyroskop
-5. Resistors: 4k7 Ohm, 220k Ohm, 330 Ohm
+4. GY-521 MPU-6050 3-Axis-Gyroskop                                   = 1,36 € (5 pc. = 6,79 €)
+5. Resistors: 4k7 Ohm, 220k Ohm, 330 Ohm                             = 0,30 €
 6. Breadboard 3x4cm
-7. TP4056 Micro USB 5V 1A Lithium Li - Ion Batterie Charger Modul
-8. 18650 LiIo Cell(z.B. Panasonic NCR18650B)
-9. Geo-Caching Petling (Size: Micro)
+7. TP4056 Micro USB 5V 1A Lithium Li - Ion Batterie Charger Modul    = 1,00 € (5 pc. = 4,99 €)
+8. 18650 LiIo Cell(z.B. Panasonic NCR18650B)                         = 6,00 € (2 pc. = 11,99 €)
+9. Geo-Caching XXL Petling (Size: Micro)                             = 0,80 € (20 pc. = 15,90 €) 
+                                                                     ============================
+                                                                     Summe: 23,21 €
 
 ### How to assemble the electronics: 
 http://www.ispindel.de/docs/iSpindelbreadboard.html
