@@ -11,8 +11,8 @@
 7. TP4056 Micro USB 5V 1A Lithium Li - Ion Batterie Charger Modul    = 1,00 € (5 pc. = 4,99 €)
 8. 18650 LiIo Cell(z.B. Panasonic NCR18650B)                         = 6,00 € (2 pc. = 11,99 €)
 9. Geo-Caching XXL Petling (Size: Micro)                             = 0,80 € (20 pc. = 15,90 €) 
-                                                                     ============================
-                                                                     Summe: 23,21 €
+                                                                     
+(Summe: 23,21 €)
 
 ### How to assemble the electronics: 
 http://www.ispindel.de/docs/iSpindelbreadboard.html
